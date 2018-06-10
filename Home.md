@@ -1,4 +1,4 @@
-# Welcome to the PQSE (Pokemon Quest Save Editor) wiki!
+# Welcome to the Pokemon Quest Save Editor wiki!
 
 
 
